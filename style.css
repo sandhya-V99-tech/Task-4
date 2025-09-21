@@ -1,0 +1,61 @@
+/* Task-4/style.css */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: #e24aa8ff;
+  color: white;
+  padding: 20px;
+}
+
+.projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 30px;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  width: 280px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card h2 {
+  color: #4a90e2;
+}
+
+.card a {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #e24a77f1;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.card a:hover {
+  background: #bd3584ff;
+}
+
+footer {
+  margin-top: 30px;
+  padding: 10px;
+  background: #222;
+  color: white;
+}

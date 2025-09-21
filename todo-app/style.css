@@ -1,0 +1,108 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+  text-align: center;
+}
+
+header {
+  background: #4a90e2;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 8px;
+  background: white;
+  color: #4a90e2;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-input {
+  margin: 20px;
+}
+
+.task-input input {
+  padding: 10px;
+  width: 60%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.task-input button {
+  padding: 10px 15px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  margin-left: 5px;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 400px;
+}
+
+ul li {
+  background: white;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+ul li.completed {
+  text-decoration: line-through;
+  background: #d3ffd3;
+}
+
+.progress {
+  margin: 20px;
+}
+
+.progress-bar {
+  background: #ddd;
+  border-radius: 8px;
+  width: 80%;
+  margin: auto;
+  height: 20px;
+}
+
+#progressFill {
+  height: 100%;
+  width: 0;
+  background: #4a90e2;
+  border-radius: 8px;
+}
+
+#quote {
+  margin: 30px;
+  font-style: italic;
+}
+
+.dark-mode {
+  background: #1e1e1e;
+  color: #f9f9f9;
+}
+
+.dark-mode header {
+  background: #111;
+}
+
+.dark-mode ul li {
+  background: #333;
+  color: white;
+}

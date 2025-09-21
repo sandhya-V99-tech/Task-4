@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Career Skill Store</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>📚 Career Skill Store</h1>
+  </header>
+
+  <main>
+    <section class="filters">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="frontend">Frontend</option>
+        <option value="backend">Backend</option>
+        <option value="ai">AI</option>
+        <option value="softskills">Soft Skills</option>
+      </select>
+
+      <select id="sortOption">
+        <option value="rating">Sort by Rating</option>
+        <option value="difficulty">Sort by Difficulty</option>
+      </select>
+    </section>
+
+    <div id="productGrid" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Sandhya V</p>
+  </footer>
+</body>
+</html>
